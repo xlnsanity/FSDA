@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Table</title>
+
+    <!-- Font Awesome CDN -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        table {
+            margin: 20px auto;
+            width: 80%;
+            border: 2px solid black;
+        }
+
+        th, td {
+            border: 2px solid black;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        img {
+            max-width: 120px;
+            max-height: 70px;
+        }
+
+        button {
+            padding: 8px 14px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<table cellpadding="15" cellspacing="8">
+
+    <tr>
+        <th>P_ID</th>
+        <th>P_NAME</th>
+        <th>P_COST</th>
+        <th>P_IMAGE</th>
+        <th>UPDATE</th>
+        <th>DELETE</th>
+    </tr>
+
+    <tr>
+        <td>111</td>
+        <td>P_ONE</td>
+        <td>₹10000</td>
+        <td>
+            <img src="https://cdn.freebiesupply.com/logos/large/2x/flipkart-logo-png-transparent.png" alt="Flipkart">
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-pen-to-square" style="margin-right:5px;"></i> UPDATE
+            </button>
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-trash" style="margin-right:5px;"></i> DELETE
+            </button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>222</td>
+        <td>P_TWO</td>
+        <td>₹20000</td>
+        <td>
+            <img src="https://static.vecteezy.com/system/resources/previews/019/766/240/non_2x/amazon-logo-amazon-icon-transparent-free-png.png" alt="Amazon">
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-pen-to-square" style="margin-right:5px;"></i> UPDATE
+            </button>
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-trash" style="margin-right:5px;"></i> DELETE
+            </button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>333</td>
+        <td>P_THREE</td>
+        <td>₹30000</td>
+        <td>
+            <img src="https://wp.logos-download.com/wp-content/uploads/2016/09/Myntra_logo.png?dl" alt="Myntra">
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-pen-to-square" style="margin-right:5px;"></i> UPDATE
+            </button>
+        </td>
+        <td>
+            <button>
+                <i class="fa-solid fa-trash" style="margin-right:5px;"></i> DELETE
+            </button>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
